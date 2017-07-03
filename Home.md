@@ -1,0 +1,2 @@
+Welcome to the inspiration-guild wiki!
+He who observer the wind will not sow,and he who regards the clouds will not reap.as you do not know whatis the way of thr wind,or how the bones grow in the womb of her who is with child,
